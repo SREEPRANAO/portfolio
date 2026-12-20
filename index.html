@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B. Sreepranao | CSE (AI &amp; ML) Student</title>
+<meta name="description" content="B. Sreepranao, B.E. Computer Science Engineering (AI &amp; ML) student at KPR Institute of Engineering and Technology, Coimbatore. Projects, certifications, hackathons and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070a;--card:#101014;--line:#26231d;--gold:#c9a45c;--gold2:#f3e2b3;--text:#efeae0;--muted:#a39d90;--mx:50%;--my:50%}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;font-weight:300;overflow-x:hidden}
+a{color:var(--gold);text-decoration:none}a:hover{color:var(--gold2)}
+::selection{background:var(--gold);color:#111}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+/* ambient layers */
+#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
+.spot{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(520px circle at var(--mx) var(--my),rgba(201,164,92,.10),transparent 65%)}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);z-index:0;pointer-events:none;opacity:.5}
+.o1{width:420px;height:420px;background:#8a6a2c;top:-120px;left:-100px;animation:fl 18s ease-in-out infinite}
+.o2{width:380px;height:380px;background:#3a2a5a;right:-120px;top:35%;opacity:.35;animation:fl 22s ease-in-out infinite reverse}
+.o3{width:340px;height:340px;background:#1f4a44;left:30%;bottom:-160px;opacity:.28;animation:fl 26s ease-in-out infinite}
+@keyframes fl{50%{transform:translate(60px,40px) scale(1.15)}}
+main,nav,footer{position:relative;z-index:2}
+.progress{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,#8a6a2c,#f3e2b3);z-index:40}
+nav{position:fixed;top:0;left:0;right:0;z-index:30;background:rgba(7,7,10,.72);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,164,92,.14)}
+nav .in{max-width:1180px;margin:auto;padding:16px 28px;display:flex;gap:28px;align-items:center}
+.logo{margin-right:auto;font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:600;letter-spacing:.1em;color:var(--gold2)}
+.logo i{color:var(--gold);font-style:normal}
+nav a.l{color:var(--muted);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;position:relative}
+nav a.l::after{content:"";position:absolute;left:0;bottom:-6px;height:1px;width:0;background:var(--gold);transition:.3s}
+nav a.l:hover{color:var(--gold2)}nav a.l:hover::after{width:100%}
+.wrap{max-width:1180px;margin:auto;padding:0 28px}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center;width:100%}
+.eyebrow{color:var(--gold);letter-spacing:.34em;text-transform:uppercase;font-size:.7rem;margin-bottom:26px;display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:52px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+h1{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(3.4rem,8vw,7rem);line-height:.96;letter-spacing:-.02em;background:linear-gradient(180deg,#fffaf0 0%,#f3e2b3 40%,#b98f45 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 em{display:block;font-style:italic;font-weight:500;background:linear-gradient(90deg,#f3e2b3,#c9a45c,#fff3d0,#c9a45c,#f3e2b3);background-size:250% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite}
+@keyframes shine{to{background-position:250% center}}
+.role{margin:26px 0 8px;color:var(--gold2);font-size:1.05rem;letter-spacing:.05em}
+.type{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86rem;color:var(--gold);min-height:1.6em;margin-bottom:18px}
+.type i{display:inline-block;width:8px;height:1em;background:var(--gold);margin-left:3px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{color:var(--muted);max-width:500px;font-size:1.02rem}
+.btns{display:flex;gap:14px;margin-top:36px;flex-wrap:wrap}
+.btn{padding:14px 32px;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold2);transition:.3s;position:relative;overflow:hidden}
+.btn.p{background:linear-gradient(135deg,#e3c887,#a98643);color:#15110a;font-weight:600;border-color:transparent}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 34px rgba(201,164,92,.25);color:#111;background:var(--gold)}
+.scroll{margin-top:46px;display:flex;align-items:center;gap:14px;font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+.scroll span{width:1px;height:46px;background:linear-gradient(var(--gold),transparent);animation:drip 2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+/* AI core graphic */
+.core{position:relative;aspect-ratio:1;max-width:560px;margin-left:auto;width:100%}
+.core svg{width:100%;height:100%;overflow:visible}
+.ring{fill:none;stroke:var(--gold);stroke-opacity:.28;stroke-width:1}
+.ring.d{stroke-dasharray:3 9}
+.rot1{transform-origin:260px 260px;animation:rot 60s linear infinite}
+.rot2{transform-origin:260px 260px;animation:rot 90s linear infinite reverse}
+@keyframes rot{to{transform:rotate(360deg)}}
+.pulse{transform-origin:260px 260px;animation:pls 3.6s ease-out infinite}
+.pulse.b{animation-delay:1.8s}
+@keyframes pls{0%{transform:scale(.4);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+.float{position:absolute;background:rgba(14,14,18,.82);border:1px solid rgba(201,164,92,.4);backdrop-filter:blur(10px);padding:12px 16px;font-family:ui-monospace,Menlo,monospace;font-size:.64rem;color:var(--gold2);letter-spacing:.06em;animation:bob 6s ease-in-out infinite}
+.float b{display:block;color:var(--gold);font-weight:500;letter-spacing:.2em;text-transform:uppercase;font-size:.58rem;margin-bottom:6px}
+.f1{left:-4%;top:6%}.f2{right:-3%;bottom:10%;animation-delay:-3s}
+@keyframes bob{50%{transform:translateY(-12px)}}
+.core .loss{width:130px;height:46px;display:block}
+.loss path{stroke-dasharray:300;stroke-dashoffset:300;animation:draw 4s ease-out infinite}
+@keyframes draw{0%{stroke-dashoffset:300}70%,100%{stroke-dashoffset:0}}
+.folds{display:flex;gap:5px;align-items:flex-end;height:44px}
+.folds i{width:16px;background:linear-gradient(var(--gold2),#8a6a2c);animation:grow 3s ease-in-out infinite;transform-origin:bottom}
+.folds i:nth-child(1){height:70%}.folds i:nth-child(2){height:90%;animation-delay:.2s}.folds i:nth-child(3){height:78%;animation-delay:.4s}.folds i:nth-child(4){height:96%;animation-delay:.6s}.folds i:nth-child(5){height:84%;animation-delay:.8s}
+@keyframes grow{50%{transform:scaleY(.72)}}
+/* sections */
+section{padding:120px 0 0}
+.sh{display:flex;align-items:center;gap:26px;margin-bottom:56px}
+.sh .n{font-family:"Cormorant Garamond",serif;font-size:clamp(3.6rem,8vw,6.5rem);font-weight:600;line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(201,164,92,.5)}
+.sh h2{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:clamp(2.1rem,4.5vw,3.4rem);line-height:1.05;background:linear-gradient(180deg,#fff7e0,#d3b36e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sh::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(201,164,92,.5),transparent)}
+.marq{overflow:hidden;border-block:1px solid var(--line);margin-top:20px;padding:18px 0;background:rgba(10,10,13,.7)}
+.marq div{display:flex;gap:46px;width:max-content;animation:mq 40s linear infinite;font-family:"Cormorant Garamond",serif;font-size:1.5rem;color:var(--gold2);letter-spacing:.06em;white-space:nowrap}
+.marq span::after{content:"◆";color:var(--gold);font-size:.55rem;margin-left:46px;vertical-align:4px}
+@keyframes mq{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:60px}
+.stat{background:#0b0b0e;padding:34px 20px;text-align:center}
+.stat b{display:block;font-family:"Cormorant Garamond",serif;font-size:3.6rem;color:var(--gold);font-weight:600;line-height:1}
+.stat span{font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.about{display:grid;grid-template-columns:1.4fr 1fr;gap:60px}
+.about p{color:var(--muted);font-size:1.08rem}.about p+p{margin-top:18px}
+.about p b{color:var(--gold2);font-weight:400}
+.facts{border-left:1px solid var(--gold);padding-left:30px}
+.facts div{margin-bottom:18px}.facts small{display:block;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:26px}
+.tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease,border-color .3s,box-shadow .3s;will-change:transform;position:relative}
+.tilt::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(300px circle at var(--cx,50%) var(--cy,50%),rgba(243,226,179,.12),transparent 60%);opacity:0;transition:.3s;z-index:2}
+.tilt:hover::before{opacity:1}
+.tilt:hover{border-color:rgba(201,164,92,.7);box-shadow:0 24px 60px rgba(0,0,0,.6),0 0 40px rgba(201,164,92,.08)}
+.pc{background:linear-gradient(165deg,#16161b,#0b0b0e);border:1px solid var(--line);overflow:hidden}
+.pc .art{display:block;width:100%;height:150px;border-bottom:1px solid var(--line)}
+.pc .bd{padding:26px 26px 28px}
+.tag{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.pc h3{font-family:"Cormorant Garamond",serif;font-size:1.7rem;font-weight:600;margin:8px 0 10px;line-height:1.15}
+.pc p{color:var(--muted);font-size:.92rem}
+.more{display:inline-block;margin-top:16px;font-size:.7rem;letter-spacing:.18em;text-transform:uppercase}
+.glow{filter:drop-shadow(0 0 5px rgba(243,226,179,.8))}
+.spin{animation:rot 24s linear infinite}
+.ecg{stroke-dasharray:420;stroke-dashoffset:420;animation:draw 3.2s ease-in-out infinite}
+.lvl{transform-box:fill-box;transform-origin:bottom;animation:lv 3.6s ease-in-out infinite;animation-delay:var(--d)}
+.spk{animation:spk 3s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes spk{0%,100%{opacity:.2;transform:translateY(6px)}50%{opacity:1;transform:translateY(-4px)}}
+@keyframes lv{50%{transform:scaleY(.6)}}
+.focus{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:22px}
+.fc{padding:34px 26px;border:1px solid var(--line);background:linear-gradient(160deg,#17171c,#0c0c0f);overflow:hidden}
+.fc svg{width:50px;height:50px;stroke:var(--gold);fill:none;stroke-width:1.2;margin-bottom:20px}
+.fc h3{font-family:"Cormorant Garamond",serif;font-size:1.55rem;font-weight:600;margin-bottom:8px}
+.fc p{color:var(--muted);font-size:.9rem}
+.fc small{display:block;margin-top:16px;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.fc::after{content:"";position:absolute;right:-44px;top:-44px;width:120px;height:120px;border:1px solid rgba(201,164,92,.2);border-radius:50%}
+.skillcol{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:38px}
+.skillcol h4{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{border:1px solid var(--line);padding:7px 17px;font-size:.85rem;background:rgba(16,16,20,.8);transition:.25s}
+.chip:hover{border-color:var(--gold);color:var(--gold2);transform:translateY(-2px)}
+/* journey */
+.jr{position:relative;margin-left:8px;padding-left:44px}
+.jr::before{content:"";position:absolute;left:0;top:6px;bottom:0;width:1px;background:linear-gradient(var(--gold),rgba(201,164,92,.05))}
+.jr .e{position:relative;padding-bottom:34px}
+.jr .e::before{content:"";position:absolute;left:-49px;top:9px;width:11px;height:11px;transform:rotate(45deg);background:var(--bg);border:1px solid var(--gold);box-shadow:0 0 14px rgba(201,164,92,.6)}
+.jr .dt{font-family:ui-monospace,Menlo,monospace;font-size:.7rem;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.jr h3{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;line-height:1.25}
+.jr p{color:var(--muted);font-size:.9rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.cc{padding:26px;border:1px solid var(--line);background:linear-gradient(165deg,#15151a,#0b0b0e);margin-bottom:16px}
+.cc h3{font-family:"Cormorant Garamond",serif;font-size:1.4rem;font-weight:600;line-height:1.25}
+.cc p{color:var(--muted);font-size:.86rem}
+.sub{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+.contact{text-align:center;padding:90px 24px;border:1px solid rgba(201,164,92,.35);background:radial-gradient(ellipse at 50% 0,rgba(201,164,92,.16),transparent 70%),#0a0a0d;position:relative;overflow:hidden}
+.contact::before,.contact::after{content:"";position:absolute;width:300px;height:300px;border:1px solid rgba(201,164,92,.15);border-radius:50%}
+.contact::before{left:-120px;bottom:-140px}.contact::after{right:-120px;top:-140px}
+.contact h3{font-family:"Cormorant Garamond",serif;font-size:clamp(2.2rem,5vw,3.8rem);font-weight:600;line-height:1.1;margin-bottom:14px;background:linear-gradient(180deg,#fff7e0,#d3b36e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact p{color:var(--muted);max-width:520px;margin:0 auto 32px}
+.cl{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-top:38px;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+footer{text-align:center;color:var(--muted);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;padding:70px 20px 44px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s,transform .9s}.rv.on{opacity:1;transform:none}
+.tilt.rv.on{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+@media(max-width:900px){.hero .wrap,.about,.two{grid-template-columns:1fr;gap:46px}.core{margin:10px auto 0;max-width:420px}.f1{left:0}.f2{right:0}.stats{grid-template-columns:repeat(2,1fr)}nav a.l{display:none}.grid{grid-template-columns:1fr}.hero{padding-top:100px}.sh .n{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+<div class="spot"></div>
+<div class="progress" id="bar"></div>
+
+<nav><div class="in">
+  <div class="logo">SREEPRANAO<i> ·</i></div>
+  <a class="l" href="#about">About</a><a class="l" href="#focus">Focus</a><a class="l" href="#projects">Projects</a><a class="l" href="#journey">Journey</a><a class="l" href="#skills">Skills</a><a class="l" href="#credentials">Credentials</a><a class="l" href="#contact">Contact</a>
+</div></nav>
+
+<main>
+<header class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">AI &amp; ML Engineering · KPRIET</div>
+    <h1>Sree<wbr>pranao<em>Boopathy</em></h1>
+    <div class="role">B.E. Computer Science Engineering (AI &amp; ML)</div>
+    <div class="type"><span id="ty"></span><i></i></div>
+    <p class="lead">A first-year engineering student building a foundation in machine learning and intelligent systems through hands-on projects, hackathons and technical workshops.</p>
+    <div class="btns">
+      <a class="btn p" href="#projects">Explore Projects</a>
+      <a class="btn" href="#contact">Get in Touch</a>
+    </div>
+    <div class="scroll"><span></span>Scroll</div>
+  </div>
+
+  <div class="core">
+    <svg viewBox="0 0 520 520" aria-hidden="true">
+      <defs>
+        <radialGradient id="cg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3d0"/><stop offset=".35" stop-color="#e3c887"/><stop offset="1" stop-color="#8a6a2c" stop-opacity="0"/></radialGradient>
+        <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".35"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="260" cy="260" r="250" fill="url(#halo)"/>
+      <circle class="ring" cx="260" cy="260" r="90"/>
+      <g class="rot1"><circle class="ring d" cx="260" cy="260" r="140"/></g>
+      <circle class="ring" cx="260" cy="260" r="190"/>
+      <g class="rot2"><circle class="ring d" cx="260" cy="260" r="240"/></g>
+      <circle class="pulse" cx="260" cy="260" r="110" fill="none" stroke="#e3c887" stroke-width="1.2"/>
+      <circle class="pulse b" cx="260" cy="260" r="110" fill="none" stroke="#e3c887" stroke-width="1.2"/>
+      <g id="links" stroke="#c9a45c" stroke-opacity=".28"></g>
+      <g id="nodes"></g>
+      <circle cx="260" cy="260" r="46" fill="url(#cg)" class="glow"/>
+      <text x="260" y="271" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="34" font-weight="700" fill="#1a1408">AI</text>
+    </svg>
+    <div class="float f1"><b>loss ↓</b><svg class="loss" viewBox="0 0 130 46"><path d="M2 6C20 8 26 28 46 32S86 40 128 42" fill="none" stroke="#f3e2b3" stroke-width="2" stroke-linecap="round"/></svg></div>
+    <div class="float f2"><b>5-fold cross-validation</b><div class="folds"><i></i><i></i><i></i><i></i><i></i></div></div>
+  </div>
+</div></header>
+
+<div class="marq"><div><span>Machine Learning</span><span>Artificial Intelligence</span><span>Data Science</span><span>Generative AI</span><span>Python</span><span>scikit-learn</span><span>MATLAB</span><span>Cybersecurity</span><span>IoT</span><span>MySQL</span><span>C Programming</span><span>Design Thinking</span><span>Machine Learning</span><span>Artificial Intelligence</span><span>Data Science</span><span>Generative AI</span><span>Python</span><span>scikit-learn</span><span>MATLAB</span><span>Cybersecurity</span><span>IoT</span><span>MySQL</span><span>C Programming</span><span>Design Thinking</span></div></div>
+
+<div class="wrap"><div class="stats rv">
+  <div class="stat"><b data-n="5">0</b><span>Events &amp; Hackathons</span></div>
+  <div class="stat"><b data-n="6">0</b><span>Projects</span></div>
+  <div class="stat"><b data-n="5">0</b><span>Certificates</span></div>
+  <div class="stat"><b data-n="3">0</b><span>Campus Roles</span></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <div class="sh rv"><div class="n">01</div><h2>About</h2></div>
+  <div class="about rv">
+    <div>
+      <p>I am a first-year B.E. Computer Science Engineering (AI &amp; ML) student at <b>KPR Institute of Engineering and Technology</b>, Coimbatore. I am interested in machine learning, data-driven problem solving and intelligent systems.</p>
+      <p>My objective is to build a strong foundation in <b>Artificial Intelligence and Machine Learning</b> through hands-on projects, coding practice and real-world challenges, and to grow into an AI engineer who designs intelligent solutions that make a practical difference.</p>
+    </div>
+    <div class="facts">
+      <div><small>Focus</small>Machine Learning · AI · Data Science</div>
+      <div><small>Also exploring</small>Generative AI · Cybersecurity · IoT · MATLAB</div>
+      <div><small>Languages</small>Tamil · English</div>
+      <div><small>Based in</small>Coimbatore, India</div>
+    </div>
+  </div>
+</div></section>
+
+<section id="focus"><div class="wrap">
+  <div class="sh rv"><div class="n">02</div><h2>AI &amp; ML Focus</h2></div>
+  <div class="focus">
+    <div class="fc tilt rv"><svg viewBox="0 0 48 48"><circle cx="10" cy="14" r="4"/><circle cx="10" cy="34" r="4"/><circle cx="24" cy="10" r="4"/><circle cx="24" cy="24" r="4"/><circle cx="24" cy="38" r="4"/><circle cx="38" cy="24" r="4"/><path d="M14 14L20 10M14 14L20 24M14 34L20 24M14 34L20 38M28 10L34 24M28 24H34M28 38L34 24"/></svg>
+      <h3>Machine Learning</h3><p>Comparing classification models and validating them with cross-validation.</p><small>Digit Recognizer</small></div>
+    <div class="fc tilt rv"><svg viewBox="0 0 48 48"><path d="M6 40V8M6 40H42"/><path d="M12 32L20 22L27 27L40 10"/><circle cx="20" cy="22" r="2"/><circle cx="27" cy="27" r="2"/><circle cx="40" cy="10" r="2"/></svg>
+      <h3>Data &amp; Prediction</h3><p>Pattern identification and prediction from satellite data for disaster management.</p><small>Cyclone Pulse · SIH 2026</small></div>
+    <div class="fc tilt rv"><svg viewBox="0 0 48 48"><path d="M24 6L28 20L42 24L28 28L24 42L20 28L6 24L20 20Z"/></svg>
+      <h3>Generative AI</h3><p>Hands-on with AI tools for presentations, data analysis and code.</p><small>be10X · LinkedIn Learning</small></div>
+    <div class="fc tilt rv"><svg viewBox="0 0 48 48"><path d="M24 5L40 11V24C40 33 33 40 24 43C15 40 8 33 8 24V11Z"/><path d="M17 24L22 29L31 19"/></svg>
+      <h3>Security &amp; IoT</h3><p>Cybersecurity fundamentals and a sensor-style project for smart waste monitoring.</p><small>Cisco · Garbage Monitoring</small></div>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="sh rv"><div class="n">03</div><h2>Selected Projects</h2></div>
+  <div class="grid">
+    <div class="pc tilt rv"><svg class="art" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g70060" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".22"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs><rect width="300" height="150" fill="#0c0c0f"/><rect width="300" height="150" fill="url(#g70060)"/><rect x="110" y="14.0" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="128" y="14.0" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="146" y="14.0" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="164" y="14.0" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="182" y="14.0" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="110" y="29.6" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="128" y="29.6" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="146" y="29.6" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="164" y="29.6" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="182" y="29.6" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="110" y="45.2" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="128" y="45.2" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="146" y="45.2" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="164" y="45.2" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="182" y="45.2" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="110" y="60.800000000000004" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="128" y="60.800000000000004" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="146" y="60.800000000000004" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="164" y="60.800000000000004" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="182" y="60.800000000000004" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="110" y="76.4" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="128" y="76.4" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="146" y="76.4" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="164" y="76.4" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="182" y="76.4" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="110" y="92.0" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="128" y="92.0" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="146" y="92.0" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="164" y="92.0" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="182" y="92.0" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="110" y="107.60000000000001" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /><rect x="128" y="107.60000000000001" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="146" y="107.60000000000001" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="164" y="107.60000000000001" width="16" height="13" rx="2" fill="#f3e2b3" opacity="1" class="glow"/><rect x="182" y="107.60000000000001" width="16" height="13" rx="2" fill="#1a1a20" opacity="0.8" /></svg><div class="bd"><div class="tag">Python · Machine Learning</div><h3>Handwritten Digit Recognizer</h3>
+      <p>A handwritten digit recognizer built with scikit-learn. Compares Logistic Regression, K-Nearest Neighbors and Support Vector Machine models using 5-fold cross-validation.</p>
+      <a class="more" href="https://github.com/SREEPRANAO/digit-recognizer-" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+    <div class="pc tilt rv"><svg class="art" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g57274" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".22"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs><rect width="300" height="150" fill="#0c0c0f"/><rect width="300" height="150" fill="url(#g57274)"/><g fill="none" stroke="#c9a45c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M92 42h20l14 56h74l14-40H120"/><circle cx="138" cy="116" r="7"/><circle cx="192" cy="116" r="7"/></g><g stroke="#f3e2b3" stroke-width="2" stroke-linecap="round" opacity=".7"><path d="M222 28h38M222 40h26M222 52h32"/></g><g fill="#f3e2b3" opacity=".85"><circle cx="146" cy="78" r="5"/><circle cx="170" cy="72" r="5"/><circle cx="194" cy="78" r="5"/></g></svg><div class="bd"><div class="tag">C Programming</div><h3>Grocery Shopping Assistant</h3>
+      <p>A menu-driven grocery list and bill calculator written in C.</p>
+      <a class="more" href="https://github.com/SREEPRANAO/Grocery-Shopping-Assistant" target="_blank" rel="noopener">View on GitHub →</a></div></div>
+    <div class="pc tilt rv"><svg class="art" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g35762" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".22"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs><rect width="300" height="150" fill="#0c0c0f"/><rect width="300" height="150" fill="url(#g35762)"/><g class="spin" style="transform-origin:150px 75px"><path d="M154.0 75.0 L154.5 75.2 L154.9 75.4 L155.3 75.6 L155.7 75.9 L156.0 76.2 L156.3 76.5 L156.6 76.9 L156.8 77.3 L156.9 77.7 L157.0 78.2 L157.0 78.6 L157.0 79.1 L156.9 79.5 L156.7 80.0 L156.5 80.5 L156.1 81.0 L155.7 81.5 L155.3 81.9 L154.7 82.4 L154.1 82.8 L153.4 83.3 L152.7 83.7 L151.8 84.0 L151.0 84.4 L150.0 84.7 L149.0 85.0 L147.9 85.2 L146.8 85.4 L145.7 85.5 L144.5 85.6 L143.2 85.6 L142.0 85.6 L140.7 85.5 L139.4 85.4 L138.1 85.2 L136.8 84.9 L135.5 84.6 L134.2 84.2 L132.9 83.7 L131.7 83.2 L130.5 82.7 L129.4 82.0 L128.3 81.3 L127.3 80.6 L126.3 79.8 L125.4 78.9 L124.6 78.0 L123.9 77.0 L123.3 76.0 L122.8 75.0 L122.3 73.9 L122.0 72.8 L121.9 71.7 L121.8 70.5 L121.9 69.3 L122.1 68.1 L122.4 66.9 L122.9 65.8 L123.5 64.6 L124.2 63.4 L125.1 62.2 L126.1 61.1 L127.2 60.0 L128.5 58.9 L129.9 57.8 L131.4 56.8 L133.1 55.9 L134.8 55.0 L136.7 54.2 L138.7 53.4 L140.8 52.8 L143.0 52.2 L145.2 51.7 L147.6 51.2 L150.0 50.9 L152.5 50.7 L155.0 50.5 L157.5 50.5 L160.1 50.5 L162.7 50.7 L165.3 51.0 L167.9 51.4 L170.5 51.9 L173.1 52.5 L175.6 53.2 L178.0 54.0 L180.4 54.9 L182.7 55.9 L185.0 57.1 L187.1 58.3 L189.1 59.6 L191.0 61.0 L192.7 62.5 L194.4 64.1 L195.8 65.8 L197.1 67.5 L198.2 69.3 L199.2 71.1 L199.9 73.1 L200.5 75.0 L200.9 77.0 L201.0 79.0 L201.0 81.0 L200.7 83.1 L200.2 85.1 L199.5 87.2 L198.6 89.2 L197.5 91.2 L196.2 93.2 L194.6 95.1 L192.8 97.0 L190.9 98.8 L188.7 100.6 L186.3 102.2 L183.8 103.8 L181.0 105.3 L178.1 106.7 L175.1 108.0 L171.8 109.2 L168.5 110.3 L165.0 111.2 L161.4 112.0 L157.7 112.6 L153.9 113.2 L150.0 113.5 L146.1 113.7 L142.1 113.8 L138.1 113.7 L134.1 113.4 L130.1 113.0 L126.1 112.4 L122.2 111.7 L118.3 110.8 L114.5 109.7 L110.8 108.5 L107.1 107.1 L103.7 105.6 L100.3 103.9 L97.1 102.1 L94.1 100.2 L91.3 98.1 L88.6 95.9 L86.2 93.6 L84.0 91.2 L82.1 88.7 L80.4 86.1 L78.9 83.4 L77.8 80.7 L76.9 77.9 L76.3 75.0 L75.9 72.1 L75.9 69.2 L76.2 66.3 L76.8 63.3 L77.7 60.4 L78.8 57.5 L80.3 54.7 L82.1 51.9 L84.2 49.1 L86.6 46.4 L89.2 43.8 L92.2 41.3 L95.4 38.9 L98.8 36.7 L102.6 34.5 L106.5 32.5 L110.7 30.6 L115.0 28.9 L119.6 27.4 L124.3 26.0 L129.2 24.9 L134.3 23.9 L139.4 23.1 L144.7 22.5 L150.0 22.1 L155.4 21.9 L160.8 21.9 L166.3 22.2 L171.7 22.6 L177.1 23.3 L182.5 24.2 L187.7 25.3 L192.9 26.6 L198.0 28.1 L202.9 29.8 L207.7 31.8 L212.3 33.9 L216.6 36.2 L220.8 38.7 L224.7 41.3 L228.4 44.2 L231.7 47.1 L234.8 50.3 L237.6 53.5 L240.0 56.9 L242.1 60.3 L243.9 63.9 L245.3 67.5 L246.3 71.2 L247.0 75.0 L247.3 78.8 L247.1 82.6 L246.6 86.4 L245.7 90.2 L244.5 94.0 L242.8 97.8 L240.7 101.5 L238.3 105.1 L235.4 108.6 L232.2 112.0 L228.7 115.4 L224.8 118.5 L220.5 121.6 L216.0 124.4 L211.1 127.1 L206.0 129.7 L200.5 132.0 L194.9 134.1 L189.0 136.0 L182.8 137.7 L176.5 139.1 L170.1 140.3 L163.5 141.2 L156.8 141.9 L150.0 142.3 L143.2 142.5 L136.3 142.4 L129.4 142.0 L122.5 141.3 L115.7 140.4 L109.0 139.2 L102.4 137.8 L95.9 136.0 L89.6 134.0 L83.4 131.8 L77.5 129.3 L71.8 126.6 L66.4 123.7 L61.3 120.5 L56.5 117.1 L52.0 113.6 L47.9 109.8 L44.1 105.9 L40.8 101.8 L37.9 97.6 L35.3 93.3 L33.3 88.8 L31.6 84.3 L30.5 79.7 L29.8 75.0 L29.5 70.3 L29.8 65.6 L30.5 60.9 L31.7 56.2 L33.4 51.5 L35.6 46.9 L38.3 42.4 L41.4 38.0 L44.9 33.7" fill="none" stroke="#c9a45c" stroke-width="2" opacity=".9"/><path d="M143.4 82.0 L142.5 81.9 L141.5 81.8 L140.5 81.7 L139.5 81.5 L138.6 81.3 L137.6 81.0 L136.6 80.7 L135.7 80.3 L134.7 79.9 L133.8 79.4 L133.0 78.9 L132.2 78.3 L131.4 77.6 L130.7 77.0 L130.1 76.2 L129.6 75.5 L129.1 74.7 L128.7 73.8 L128.4 72.9 L128.2 72.0 L128.1 71.1 L128.1 70.2 L128.2 69.2 L128.4 68.3 L128.7 67.3 L129.2 66.3 L129.7 65.4 L130.4 64.4 L131.2 63.4 L132.1 62.5 L133.1 61.6 L134.2 60.8 L135.5 59.9 L136.8 59.1 L138.2 58.4 L139.8 57.7 L141.4 57.0 L143.2 56.5 L145.0 55.9 L146.9 55.5 L148.8 55.1 L150.9 54.8 L152.9 54.6 L155.1 54.5 L157.2 54.5 L159.4 54.5 L161.6 54.6 L163.9 54.9 L166.1 55.2 L168.3 55.6 L170.5 56.1 L172.6 56.7 L174.8 57.4 L176.8 58.2 L178.8 59.1 L180.7 60.1 L182.6 61.1 L184.3 62.3 L185.9 63.5 L187.5 64.8 L188.8 66.2 L190.1 67.6 L191.2 69.2 L192.2 70.7 L193.0 72.3 L193.7 74.0 L194.1 75.7 L194.4 77.5 L194.6 79.2 L194.5 81.0 L194.2 82.8 L193.8 84.6 L193.2 86.4 L192.3 88.2 L191.3 90.0 L190.1 91.7 L188.7 93.4 L187.1 95.1 L185.3 96.7 L183.4 98.2 L181.2 99.7 L178.9 101.1 L176.5 102.5 L173.9 103.7 L171.1 104.8 L168.2 105.9 L165.2 106.8 L162.0 107.6 L158.8 108.3 L155.4 108.8 L152.0 109.3 L148.5 109.6 L145.0 109.7 L141.4 109.8 L137.8 109.6 L134.2 109.4 L130.6 109.0 L127.0 108.4 L123.5 107.7 L120.0 106.8 L116.5 105.8 L113.2 104.7 L110.0 103.4 L106.8 102.0 L103.8 100.5 L101.0 98.8 L98.3 97.0 L95.7 95.1 L93.4 93.1 L91.3 91.0 L89.3 88.8 L87.6 86.4 L86.1 84.1 L84.9 81.6 L83.9 79.1 L83.1 76.5 L82.6 73.9 L82.4 71.2 L82.5 68.6 L82.8 65.9 L83.4 63.2 L84.3 60.6 L85.4 57.9 L86.9 55.3 L88.6 52.7 L90.6 50.2 L92.9 47.8 L95.4 45.4 L98.1 43.2 L101.2 41.0 L104.4 38.9 L107.9 37.0 L111.6 35.2 L115.5 33.5 L119.6 32.0 L123.8 30.6 L128.2 29.4 L132.8 28.4 L137.5 27.5 L142.3 26.8 L147.2 26.3 L152.1 26.0 L157.1 25.9 L162.1 26.0 L167.2 26.3 L172.2 26.8 L177.2 27.5 L182.1 28.4 L187.0 29.4 L191.8 30.7 L196.4 32.2 L201.0 33.9 L205.3 35.7 L209.5 37.7 L213.5 39.9 L217.3 42.3 L220.9 44.8 L224.2 47.5 L227.3 50.3 L230.0 53.2 L232.5 56.3 L234.7 59.5 L236.6 62.7 L238.1 66.1 L239.3 69.5 L240.1 73.0 L240.6 76.5 L240.7 80.0 L240.5 83.6 L239.9 87.2 L239.0 90.7 L237.6 94.3 L235.9 97.7 L233.9 101.2 L231.5 104.5 L228.7 107.8 L225.6 111.0 L222.1 114.0 L218.4 117.0 L214.3 119.8 L209.9 122.4 L205.3 124.9 L200.3 127.2 L195.2 129.3 L189.8 131.2 L184.2 132.9 L178.4 134.4 L172.4 135.7 L166.3 136.7 L160.0 137.5 L153.7 138.1 L147.3 138.4 L140.8 138.4 L134.4 138.2 L127.9 137.8 L121.4 137.1 L115.0 136.1 L108.7 134.9 L102.6 133.4" fill="none" stroke="#f3e2b3" stroke-width="1" opacity=".45"/></g><circle cx="150" cy="75" r="6" fill="#f3e2b3" class="glow"/></svg><div class="bd"><div class="tag">SIH 2026 · Internal Round</div><h3>Cyclone Pulse</h3>
+      <p>An AI/ML-based approach to identifying and predicting tropical cyclone patterns from multi-source satellite data (Disaster Management theme). Presented to a judging panel at KPRIET on 10 September 2026.</p></div></div>
+    <div class="pc tilt rv"><svg class="art" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g15003" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".22"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs><rect width="300" height="150" fill="#0c0c0f"/><rect width="300" height="150" fill="url(#g15003)"/><g fill="none" stroke="#c9a45c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M62 70C62 44 76 26 90 26s28 18 28 44l-9 -7 -8 9 -8 -9 -8 9 -8 -9z"/><path d="M64 80l9 7 8 -9 8 9 8 -9 8 9 8 -7c-1 22 -14 38 -26 38S66 102 64 80z" transform="translate(0 6)"/></g><g stroke="#f3e2b3" stroke-width="1.6" stroke-linecap="round" opacity=".8"><path d="M132 76h36"/><path d="M160 69l8 7-8 7"/></g><path d="M190 118c14-6 22-26 40-26s26 20 42 26z" fill="#f3e2b3" opacity=".92" class="glow"/><path d="M178 118h110" stroke="#c9a45c" stroke-width="2" stroke-linecap="round"/><g fill="#f3e2b3"><circle class="spk" style="--d:0s" cx="214" cy="80" r="2"/><circle class="spk" style="--d:.6s" cx="232" cy="70" r="1.6"/><circle class="spk" style="--d:1.2s" cx="248" cy="82" r="2"/><circle class="spk" style="--d:1.8s" cx="224" cy="60" r="1.4"/><circle class="spk" style="--d:2.4s" cx="258" cy="66" r="1.6"/></g></svg><div class="bd"><div class="tag">Project Expo 2026 · KPRIET</div><h3>CARCOLA</h3>
+      <p>Presented at the Project Expo organized by the Department of Science and Humanities on 8 September 2026, explaining the problem, design and working to visitors and evaluators.</p></div></div>
+    <div class="pc tilt rv"><svg class="art" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g98376" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".22"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs><rect width="300" height="150" fill="#0c0c0f"/><rect width="300" height="150" fill="url(#g98376)"/><path class="ecg" d="M10 80H90l10-14 12 40 14-70 14 60 10-16H200" fill="none" stroke="#f3e2b3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M200 80h14l8-10 10 22 8-12h52" fill="none" stroke="#c9a45c" stroke-width="2" opacity=".7"/><path d="M150 132c-14-10-26-20-26-31 0-8 6-13 13-13 5 0 10 3 13 8 3-5 8-8 13-8 7 0 13 5 13 13 0 11-12 21-26 31z" transform="translate(0 -18) scale(1)" fill="none" stroke="#c9a45c" stroke-width="1.4" opacity=".5"/></svg><div class="bd"><div class="tag">Design Thinking · Prototype</div><h3>CareCue</h3>
+      <p>A solution designed for the Design Thinking course, taken from user understanding and problem definition through ideation to a working prototype.</p></div></div>
+    <div class="pc tilt rv"><svg class="art" viewBox="0 0 300 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><radialGradient id="g8290" cx="50%" cy="50%" r="60%"><stop offset="0" stop-color="#c9a45c" stop-opacity=".22"/><stop offset="1" stop-color="#c9a45c" stop-opacity="0"/></radialGradient></defs><rect width="300" height="150" fill="#0c0c0f"/><rect width="300" height="150" fill="url(#g8290)"/><rect x="70" y="22" width="34" height="100" rx="4" fill="none" stroke="#c9a45c" stroke-width="1.6" opacity=".75"/><rect class="lvl" style="--d:0.0s" x="73" y="86.1" width="28" height="32.9" rx="2" fill="#f3e2b3" opacity=".85"/><rect x="122" y="22" width="34" height="100" rx="4" fill="none" stroke="#c9a45c" stroke-width="1.6" opacity=".75"/><rect class="lvl" style="--d:0.25s" x="125" y="53.2" width="28" height="65.8" rx="2" fill="#f3e2b3" opacity=".85"/><rect x="174" y="22" width="34" height="100" rx="4" fill="none" stroke="#c9a45c" stroke-width="1.6" opacity=".75"/><rect class="lvl" style="--d:0.5s" x="177" y="72.0" width="28" height="47.0" rx="2" fill="#f3e2b3" opacity=".85"/><rect x="226" y="22" width="34" height="100" rx="4" fill="none" stroke="#c9a45c" stroke-width="1.6" opacity=".75"/><rect class="lvl" style="--d:0.75s" x="229" y="34.39999999999999" width="28" height="84.60000000000001" rx="2" fill="#f3e2b3" opacity=".85"/><path d="M40 132H260" stroke="#c9a45c" stroke-width="1.2" opacity=".5"/></svg><div class="bd"><div class="tag">Mini Project · IoT</div><h3>Garbage Monitoring System</h3>
+      <p>Monitors garbage levels to support efficient waste collection and a cleaner environment, applying programming and logic to a real civic issue.</p></div></div>
+  </div>
+</div></section>
+
+<section id="journey"><div class="wrap">
+  <div class="sh rv"><div class="n">04</div><h2>2026 Journey</h2></div>
+  <div class="jr">
+    <div class="e rv"><div class="dt">08 Sep 2026</div><h3>Project Expo · CARCOLA</h3><p>Presented to visitors and evaluators at KPRIET.</p></div>
+    <div class="e rv"><div class="dt">10 Sep 2026</div><h3>Smart India Hackathon, Internal Round · Cyclone Pulse</h3><p>Team presentation to a judging panel.</p></div>
+    <div class="e rv"><div class="dt">26 Sep 2026</div><h3>CINERECAP 4.0</h3><p>Sangamam cultural event by Naadakalaya, the KPRIET drama club.</p></div>
+    <div class="e rv"><div class="dt">28 Sep 2026</div><h3>MATLAB Onramp completed</h3><p>MathWorks self-paced course, 100% completed.</p></div>
+    <div class="e rv"><div class="dt">Oct 2026</div><h3>AI Tools &amp; Claude Workshop</h3><p>be10X certificate of completion.</p></div>
+    <div class="e rv"><div class="dt">14 Nov 2026</div><h3>International Hackathon 5.0 · Round 1</h3><p>Organized by KIT-Coimbatore with ECLearnix EdTech LLC, USA.</p></div>
+    <div class="e rv"><div class="dt">24 Nov 2026</div><h3>Code Sprint · Freshers Edition</h3><p>HackerRank Campus Crew, KPRIET.</p></div>
+    <div class="e rv"><div class="dt">Dec 2026</div><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy, verified credential.</p></div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="wrap">
+  <div class="sh rv"><div class="n">05</div><h2>Skills</h2></div>
+  <div class="skillcol rv">
+    <div><h4>Technical</h4><div class="chips"><span class="chip">Python</span><span class="chip">C</span><span class="chip">MySQL</span><span class="chip">MATLAB</span><span class="chip">Scikit-learn</span><span class="chip">Canva</span></div></div>
+    <div><h4>Professional</h4><div class="chips"><span class="chip">Event Coordination</span><span class="chip">Teamwork &amp; Leadership</span><span class="chip">Problem Solving</span><span class="chip">Communication</span></div></div>
+    <div><h4>Interests</h4><div class="chips"><span class="chip">Machine Learning</span><span class="chip">Generative AI</span><span class="chip">Data Analytics</span><span class="chip">Cybersecurity</span><span class="chip">IoT</span></div></div>
+  </div>
+</div></section>
+
+<section id="credentials"><div class="wrap">
+  <div class="sh rv"><div class="n">06</div><h2>Credentials</h2></div>
+  <div class="two">
+    <div class="rv">
+      <div class="sub">Certifications &amp; Training</div>
+      <div class="cc"><h3>Introduction to Cybersecurity</h3><p>Cisco Networking Academy · December 2026</p></div>
+      <div class="cc"><h3>AI Tools &amp; Claude Workshop</h3><p>be10X · October 2026</p></div>
+      <div class="cc"><h3>MATLAB Onramp</h3><p>MathWorks · September 2026</p></div>
+      <div class="cc"><h3>Generative AI: From Prompts to Partnership</h3><p>LinkedIn Learning</p></div>
+      <div class="cc"><h3>Hands-Only CPR</h3><p>American Heart Association programme</p></div>
+    </div>
+    <div class="rv">
+      <div class="sub">Education</div>
+      <div class="cc"><h3>B.E. CSE (AI &amp; ML)</h3><p>KPR Institute of Engineering and Technology · 2026–2030</p></div>
+      <div class="cc"><h3>Class XII · CBSE · 71%</h3><p>CS Academy, Erode · 2026</p></div>
+      <div class="cc"><h3>Class X · CBSE · 90%</h3><p>CS Academy, Erode · 2024</p></div>
+      <div class="sub" style="margin-top:34px">Leadership</div>
+      <div class="cc"><h3>Event Coordinator</h3><p>Hostel Committee</p></div>
+      <div class="cc"><h3>Volunteer</h3><p>Ignitron '26 and Arambh '26</p></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact rv">
+    <div class="eyebrow" style="justify-content:center">Contact</div>
+    <h3>Let's build something intelligent.</h3>
+    <p>Open to projects, hackathon teams and learning opportunities in AI &amp; ML.</p>
+    <a class="btn p" href="mailto:sreepranao08@gmail.com">Send an Email</a>
+    <div class="cl">
+      <a href="https://www.linkedin.com/in/sreepranao-boopathy-341a26374" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/SREEPRANAO" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:sreepranao08@gmail.com">sreepranao08@gmail.com</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer>© 2026 B. Sreepranao · Coimbatore, India</footer>
+
+<script>
+(function(){
+var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+/* background particle network */
+var c=document.getElementById('bg'),x=c.getContext('2d'),W,H,P=[],m={x:-999,y:-999};
+function size(){var d=Math.min(window.devicePixelRatio||1,2);W=innerWidth;H=innerHeight;c.width=W*d;c.height=H*d;c.style.width=W+'px';c.style.height=H+'px';x.setTransform(d,0,0,d,0,0);var n=Math.max(30,Math.min(85,Math.floor(W*H/24000)));P=[];for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.3,vy:(Math.random()-.5)*.3})}
+size();addEventListener('resize',size);
+var root=document.documentElement;
+addEventListener('mousemove',function(e){m.x=e.clientX;m.y=e.clientY;root.style.setProperty('--mx',e.clientX+'px');root.style.setProperty('--my',e.clientY+'px')});
+function frame(){x.clearRect(0,0,W,H);
+for(var i=0;i<P.length;i++){var p=P[i];if(!reduce){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1}
+for(var j=i+1;j<P.length;j++){var q=P[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.sqrt(dx*dx+dy*dy);if(d<140){x.strokeStyle='rgba(201,164,92,'+(.16*(1-d/140))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}
+var mx=p.x-m.x,my=p.y-m.y,md=Math.sqrt(mx*mx+my*my);if(md<170){x.strokeStyle='rgba(243,226,179,'+(.4*(1-md/170))+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(m.x,m.y);x.stroke()}
+x.fillStyle='rgba(232,211,162,.7)';x.beginPath();x.arc(p.x,p.y,1.5,0,6.283);x.fill()}
+if(!reduce)requestAnimationFrame(frame)}
+frame();
+/* orbiting nodes in AI core */
+var NS='http://www.w3.org/2000/svg',nodes=document.getElementById('nodes'),links=document.getElementById('links');
+var defs=[{r:90,s:.5,a:0,t:'ML'},{r:90,s:.5,a:3.14,t:'DL'},{r:140,s:-.32,a:1,t:'DATA'},{r:140,s:-.32,a:4.1,t:'GenAI'},{r:190,s:.22,a:2,t:'PYTHON'},{r:190,s:.22,a:5.2,t:'IoT'},{r:240,s:-.14,a:.6,t:'SECURITY'},{r:240,s:-.14,a:3.7,t:'MATLAB'}];
+defs.forEach(function(d){var g=document.createElementNS(NS,'g'),ln=document.createElementNS(NS,'line');ln.setAttribute('x1',260);ln.setAttribute('y1',260);links.appendChild(ln);
+var ci=document.createElementNS(NS,'circle');ci.setAttribute('r',5);ci.setAttribute('fill','#f3e2b3');ci.setAttribute('class','glow');
+var tx=document.createElementNS(NS,'text');tx.textContent=d.t;tx.setAttribute('font-size','10');tx.setAttribute('letter-spacing','2');tx.setAttribute('fill','#e3c887');tx.setAttribute('font-family','Inter,sans-serif');tx.setAttribute('dx',10);tx.setAttribute('dy',3);
+g.appendChild(ci);g.appendChild(tx);nodes.appendChild(g);d.g=g;d.ln=ln});
+var t0=0;function orbit(t){t/=1000;defs.forEach(function(d){var a=d.a+t*d.s,px=260+d.r*Math.cos(a),py=260+d.r*Math.sin(a);d.g.setAttribute('transform','translate('+px+','+py+')');d.ln.setAttribute('x2',px);d.ln.setAttribute('y2',py)});if(!reduce)requestAnimationFrame(orbit)}
+requestAnimationFrame(orbit);
+/* typing */
+var words=['Machine Learning','Artificial Intelligence','Data Science & Analytics','Generative AI'],wi=0,ci=0,del=false,ty=document.getElementById('ty');
+function tick(){var w=words[wi];ty.textContent='> '+w.slice(0,ci);if(!del&&ci<w.length){ci++;setTimeout(tick,70)}else if(!del){del=true;setTimeout(tick,1400)}else if(ci>0){ci--;setTimeout(tick,35)}else{del=false;wi=(wi+1)%words.length;setTimeout(tick,300)}}
+if(reduce)ty.textContent='> '+words.join(' · ');else tick();
+/* reveal + count up */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');var b=e.target.querySelectorAll('[data-n]');b.forEach(function(el){var n=+el.dataset.n,i=0;var iv=setInterval(function(){i++;el.textContent=i;if(i>=n)clearInterval(iv)},120)});io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+/* 3D tilt */
+if(!reduce&&matchMedia('(hover:hover)').matches)document.querySelectorAll('.tilt').forEach(function(el){
+el.addEventListener('mousemove',function(e){var r=el.getBoundingClientRect(),px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;el.style.setProperty('--ry',((px-.5)*9)+'deg');el.style.setProperty('--rx',((.5-py)*9)+'deg');el.style.setProperty('--cx',(px*100)+'%');el.style.setProperty('--cy',(py*100)+'%')});
+el.addEventListener('mouseleave',function(){el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg')})});
+/* progress */
+var bar=document.getElementById('bar');addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+})();
+</script>
+</body>
+</html>
